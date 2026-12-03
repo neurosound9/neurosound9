@@ -24,10 +24,10 @@ predictable, with a clean and pleasant interface.
 | NeuroDeEss | De-esser | 🚧 in development |
 
 ## Planned
-- **NeuroGate**: gate
-- **NeuroExp**: expander
 - **NeuroAnaly**: analyzer
-- **Neuro8QCo**: EQ with compressor
+- **Reverb**
+- **Delay**
+- **NeuroGate**: gate
 
 ## Goals
 - Native, signed **AAX** builds for Pro Tools
