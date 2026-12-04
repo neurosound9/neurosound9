@@ -17,10 +17,8 @@ predictable, with a clean and pleasant interface.
 | Neuro8DynQ | 8-band dynamic EQ with external sidechain and M/S mode | ✅ released (VST3) |
 | NeuroComp | Clean compressor, sidechain filter, M/S mode, lookahead | ✅ released (VST3) |
 | NeuroClipper | Clipper with hard/soft shapes, oversampling, before/after peak and LUFS meters | ✅ released (VST3) |
-| NeuroHaPan | Autopan with tempo sync and distance/volume effect | ✅ released (VST3) |
 | NeuroDrive | Six-module saturation and distortion multi-effect, oversampling, auto gain | ✅ released (VST3) |
 | NeuroMod | Six-module modulation multi-effect: chorus, flanger, phaser, tremolo, vibrato, ring mod | ✅ released (VST3) |
-| NeuroTrig | Drum trigger: detects hits, mixes or replaces them with your samples, MIDI export | ✅ released (VST3) |
 | NeuroDeEss | Split-band de-esser with listen mode and lookahead | ✅ released (VST3) |
 | NeuroGate | Transparent gate / downward expander with lookahead and MIDI trigger | ✅ released (VST3) |
 | NeuroTransient | Transient shaper: attack and sustain, 1 or 3 bands | ✅ released (VST3) |
@@ -31,8 +29,7 @@ predictable, with a clean and pleasant interface.
 
 ## Goals
 - Native, signed **AAX** builds for Pro Tools
-- Free, non-commercial distribution for colleagues and anyone who finds
-  them useful
+- Free, non-commercial distribution for colleagues and anyone who finds them useful
 
 ## Contact
 GitHub: [neurosound9](https://github.com/neurosound9)
