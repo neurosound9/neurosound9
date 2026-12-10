@@ -36,5 +36,8 @@ Website: **[neurosound9.github.io](https://neurosound9.github.io)**
 
 All plugins are VST3 for Windows 64-bit.
 
+## Goals
+- Native **AAX** builds for Pro Tools (planned)
+
 ## Contact
 GitHub: [neurosound9](https://github.com/neurosound9)
