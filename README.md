@@ -1,6 +1,6 @@
 # Hi, I'm neurosound 👋
 
-I'm a sound engineer working in Pro Tools, Reaper, Studio One and Ableton.
+I'm an experienced audio engineer with more than 10 years in the industry and over 20 million streams, working in Pro Tools, Reaper, Studio One and Ableton.
 
 ## Neuro Audio: plugins for mixing and mastering
 I build plugins for my own workflow, together with Claude, using JUCE.
