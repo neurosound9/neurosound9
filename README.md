@@ -31,7 +31,7 @@ Website: **[neurosound9.github.io](https://neurosound9.github.io)**
 | [NeuroDelay](https://github.com/neurosound9/NeuroDelay) | Stereo / ping-pong delay with tempo sync, in-loop filters and ducking |
 | [NeuroAnaly](https://github.com/neurosound9/NeuroAnaly) | Analyzer: spectrum, spectrogram, vectorscope, LUFS, true peak, K-System, comparison between instances |
 | [NeuroGrain](https://github.com/neurosound9/NeuroGrain) | Granular sampler in Audio (effect) and MIDI (instrument) versions |
-| [NeuroTriarch](https://github.com/neurosound9/NeuroTriarch) | Paraphonic semi-modular synthesizer with a rack of up to 13 modules |
+| [NeuroTriarch](https://github.com/neurosound9/NeuroTriarch) | Paraphonic semi-modular synthesizer with a rack of up to 15 modules |
 | [NeuroS38](https://github.com/neurosound9/NeuroS38) | Duophonic analogue-style synthesizer |
 
 All plugins are VST3 for Windows 64-bit.
