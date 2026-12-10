@@ -29,7 +29,7 @@ predictable, with a clean and pleasant interface.
 
 ## Goals
 - Native, signed **AAX** builds for Pro Tools
-- Free, non-commercial distribution for colleagues and anyone who finds them useful
+- Distribution of the plugins to colleagues and anyone who finds them useful
 
 ## Contact
 GitHub: [neurosound9](https://github.com/neurosound9)
