@@ -30,11 +30,12 @@ Website: **[neurosound9.github.io](https://neurosound9.github.io)**
 | [NeuroVerb](https://github.com/neurosound9/NeuroVerb) | Plate / room / hall reverb with tail EQ |
 | [NeuroDelay](https://github.com/neurosound9/NeuroDelay) | Stereo / ping-pong delay with tempo sync, in-loop filters and ducking |
 | [NeuroAnaly](https://github.com/neurosound9/NeuroAnaly) | Analyzer: spectrum, spectrogram, vectorscope, LUFS, true peak, K-System, comparison between instances |
+| [NeuroAmp](https://github.com/neurosound9/NeuroAmp) | Neural amp loader (.nam models) with cabinet impulse responses, tone controls and an optional online library |
 | [NeuroGrain](https://github.com/neurosound9/NeuroGrain) | Granular sampler effect |
 | [NeuroTriarch](https://github.com/neurosound9/NeuroTriarch) | Paraphonic semi-modular synthesizer with a rack of up to 15 modules |
 | [NeuroS38](https://github.com/neurosound9/NeuroS38) | Duophonic analogue-style synthesizer |
 
-All plugins are VST3 for Windows 64-bit.
+All plugins are VST3 for Windows 64-bit. The effects have presets and MIDI learn.
 
 ## Goals
 - Native **AAX** builds for Pro Tools (planned)
