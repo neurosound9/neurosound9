@@ -2,6 +2,22 @@
 
 I'm an experienced audio engineer with more than 10 years in the industry and over 20 million streams, working in Pro Tools, Reaper, Studio One and Ableton.
 
+## TORCH: a multi-user DAW
+<a href="https://github.com/neurosound9/Torch"><img src="https://raw.githubusercontent.com/neurosound9/Torch/main/resources/icon.png" width="96" align="right" alt="TORCH logo"></a>
+
+[TORCH](https://github.com/neurosound9/Torch) is a digital audio workstation in which several people
+record, edit and mix in one project at the same time, on a local network or over the internet.
+It is written in C++20 with JUCE and Tracktion Engine.
+
+- Shared editing, transport, mixer and plugin windows in real time, or a view of your own
+- Encrypted direct connection by invite, with no server or VPN to set up
+- Recording from a colleague's input, voice, video and text chat
+- VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
+- Import from Pro Tools, Reaper, Ableton Live, Studio One and FL Studio, export to AAF
+
+Windows 64-bit, GPLv3 or later: **[Releases](https://github.com/neurosound9/Torch/releases)** ·
+**[Manual](https://github.com/neurosound9/Torch/blob/main/docs/MANUAL.md)**
+
 ## Neuro Audio: plugins for mixing and mastering
 I build plugins for my own workflow, together with Claude, using JUCE.
 The idea is simple: tools for mixing and mastering with a transparent
