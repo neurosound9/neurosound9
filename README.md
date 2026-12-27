@@ -15,6 +15,8 @@ It is written in C++20 with JUCE and Tracktion Engine.
 - VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
 - Import from Pro Tools, Reaper, Ableton Live, Studio One and FL Studio, export to AAF
 
+Website: **[neurosound9.github.io/torch](https://neurosound9.github.io/torch/)**
+
 Windows 64-bit, GPLv3 or later: **[Releases](https://github.com/neurosound9/Torch/releases)** ·
 **[Manual](https://github.com/neurosound9/Torch/blob/main/docs/MANUAL.md)**
 
