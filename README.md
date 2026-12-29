@@ -13,7 +13,8 @@ It is written in C++20 with JUCE and Tracktion Engine.
 - Encrypted direct connection by invite, with no server or VPN to set up
 - Recording from a colleague's input, voice, video and text chat
 - VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
-- Import from Pro Tools, Reaper, Ableton Live, Studio One and FL Studio, export to AAF
+- Import from Pro Tools, Reaper, Ableton Live, Studio One, FL Studio and Cubase (.dawproject), export to AAF
+- New in 0.34: Pad Rack, MULTI REC, sidechain, OSC and a TouchDesigner plugin
 
 Website: **[neurosound9.github.io/torch](https://neurosound9.github.io/torch/)**
 
