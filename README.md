@@ -11,7 +11,8 @@ It is written in C++20 with JUCE and Tracktion Engine.
 
 - Shared editing, transport, mixer and plugin windows in real time, or a view of your own
 - Encrypted direct connection by invite, with no server or VPN to set up
-- Recording from a colleague's input, voice, video and text chat
+- Recording from a colleague's input
+- Video chat in the project: camera or screen sharing, with voice and text chat
 - VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
 - Import from Pro Tools, Reaper, Ableton Live, Studio One, FL Studio and Cubase (.dawproject), export to AAF
 - New in 0.36.1 to 0.36.4: Rack with layers, tempo-synced loops and tempo markers, plugin manager, assistant through Claude Code or other AI programs over MCP
