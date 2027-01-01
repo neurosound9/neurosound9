@@ -14,7 +14,7 @@ It is written in C++20 with JUCE and Tracktion Engine.
 - Recording from a colleague's input, voice, video and text chat
 - VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
 - Import from Pro Tools, Reaper, Ableton Live, Studio One, FL Studio and Cubase (.dawproject), export to AAF
-- New in 0.36: NeuroRack with slicing, OSC routing, level meters and new rulers
+- New in 0.36.1 to 0.36.4: Rack with layers, tempo-synced loops and tempo markers, plugin manager, assistant through Claude Code or other AI programs over MCP
 - **TouchDesigner** plugins: sound, notes, bar and mixer state of every track, also over the network, and video back into the chat
 
 Website: **[neurosound9.github.io/torch](https://neurosound9.github.io/torch/)**
