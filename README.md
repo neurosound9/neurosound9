@@ -12,10 +12,11 @@ It is written in C++20 with JUCE and Tracktion Engine.
 - Shared editing, transport, mixer and plugin windows in real time, or a view of your own
 - Encrypted direct connection by invite, with no server or VPN to set up
 - Recording from a colleague's input
-- Video chat in the project: camera or screen sharing (screen in up to 1080p), with voice and text chat
+- Video chat in the project: everyone can share camera and screen (screen in up to 1080p), with voice and text chat
+- AI assistant by voice or text: controls tracks, mixer, plugins, MIDI and rendering. Works with a local model in LM Studio, Claude Code, ChatGPT or Claude, and is open to other AI programs over MCP
 - VST3 and ARA hosting; SYNC delivers the finished sound of plugins you don't have
 - Import from Pro Tools, Reaper, Ableton Live, Studio One, FL Studio and Cubase (.dawproject), export to AAF
-- New in 0.36.1 to 0.36.6: Rack with layers, tempo-synced loops and warp markers, plugin manager, assistant through Claude Code or other AI programs over MCP
+- New in 0.36.1 to 0.36.6: Rack with layers, tempo-synced loops and warp markers, plugin manager, smoother screen sharing, measuring by the assistant
 - **TouchDesigner** plugins: sound, notes, bar and mixer state of every track, also over the network, and video back into the chat
 
 Website: **[neurosound9.github.io/torch](https://neurosound9.github.io/torch/)**
